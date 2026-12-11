@@ -1,0 +1,21 @@
+Linux File Permissions and Ownership
+Linux enforces access control on every file and directory using three permission types across three user classes.
+Permission Types:
+- r (Read = 4): View file contents or list directory contents.
+- w (Write = 2): Modify a file or add/delete files inside a directory.
+- x (Execute = 1): Run a file as a program/script or enter (cd into) a directory.
+User Classes:
+- u (User/Owner): The user who owns the file.
+- g (Group): Members of the file's assigned group.
+- o (Others): All other system users.
+Reading Permission Strings:
+Running "ls -l" outputs a 10-character string such as "-rwxr-xr--":
+- Character 1 indicates file type ("-" for regular file, "d" for directory, "l" for symbolic link).
+- Characters 2-4 ("rwx") show owner permissions (4+2+1 = 7).
+- Characters 5-7 ("r-x") show group permissions (4+0+1 = 5).
+- Characters 8-10 ("r--") show others' permissions (4+0+0 = 4).
+Modifying Permissions and Ownership:
+- chmod 755 script.sh: Sets rwxr-xr-x using octal notation so the owner can read/write/execute while group and others can read/execute.
+- chmod +x deploy.sh: Adds execute permission for all classes using symbolic notation.
+- chown alice:developers app.py: Changes the file owner to "alice" and the group to "developers" (requires sudo for files you do not own).
+- sudo command: Executes a single command with superuser (root) privileges.

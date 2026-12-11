@@ -1,0 +1,17 @@
+Linux Process Management and Systemd Services
+Every running program in Linux is a process identified by a unique Process ID (PID).
+Monitoring and Controlling Processes:
+- ps aux: Displays a snapshot of all active processes across all users, including PID, CPU%, memory%, and command name.
+- top (or htop): Opens an interactive, real-time view of system resource usage and running processes.
+- kill PID: Sends the SIGTERM (signal 15) request to terminate a process gracefully.
+- kill -9 PID: Sends SIGKILL (signal 9) to force-terminate an unresponsive process immediately.
+- command &: Runs a command in the background so your terminal remains usable.
+- jobs and fg: Lists background jobs and brings a background job back to the foreground.
+Managing Background Services with systemd:
+Modern Linux distributions use systemd and the systemctl command to manage background daemons (such as ssh, nginx, or docker):
+- sudo systemctl status nginx: Checks whether the nginx service is active, enabled, or failing, and shows recent log lines.
+- sudo systemctl start nginx: Starts the service immediately.
+- sudo systemctl stop nginx: Stops a running service.
+- sudo systemctl restart nginx: Restarts the service to apply configuration changes.
+- sudo systemctl enable nginx: Configures the service to start automatically at boot time.
+- journalctl -u nginx -n 50: Views the last 50 systemd log entries for the nginx service.

@@ -1,0 +1,16 @@
+Linux Filesystem Hierarchy and Navigation
+In Linux, everything is organized under a single root directory represented by a forward slash (/).
+Key top-level directories include:
+- /home: Personal directories for regular users (e.g., /home/alice).
+- /etc: System-wide configuration files (such as /etc/fstab and /etc/ssh/sshd_config).
+- /var: Variable data files that change frequently, including system logs in /var/log.
+- /bin and /usr/bin: Essential user command binaries such as ls, cp, grep, and bash.
+- /tmp: Temporary files cleared upon reboot.
+Essential Navigation and File Commands:
+- pwd: Print Working Directory; displays the full path of your current location.
+- ls -la: Lists all files in the current directory, including hidden files starting with a dot (.), along with permissions, owner, size, and modification date.
+- cd /path/to/dir: Changes the current directory. Use "cd .." to move up one level and "cd ~" to return to your home directory.
+- cp source dest: Copies a file. Use "cp -r source_dir dest_dir" to copy directories recursively.
+- mv old_name new_name: Moves or renames files and directories.
+- rm file_name: Deletes a file permanently. Use "rm -r dir_name" to remove a directory and its contents.
+- find /var/log -name "*.log": Searches for files matching a pattern inside a directory tree.

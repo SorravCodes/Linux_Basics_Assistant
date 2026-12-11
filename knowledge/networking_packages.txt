@@ -1,0 +1,15 @@
+Linux Networking, Text Processing, and Package Management
+Networking and Remote Access:
+- ip a (or ip addr): Displays network interfaces and assigned IPv4/IPv6 addresses.
+- ping -c 4 example.com: Sends 4 ICMP echo packets to test network connectivity and latency.
+- ss -tulnp: Lists all listening TCP (-t) and UDP (-u) ports along with the numeric port (-n) and owning process (-p).
+- curl -I https://example.com: Fetches HTTP response headers from a URL to test web endpoints.
+- ssh user@192.168.1.10: Opens an encrypted remote shell session to another Linux host.
+Pipes, Redirection, and Text Filtering:
+- grep -rn "ERROR" /var/log/: Searches recursively for the string "ERROR" with line numbers.
+- command > output.txt: Redirects standard output to a file, overwriting existing contents.
+- command >> output.txt: Appends standard output to the end of a file.
+- ps aux | grep python: Uses a pipe (|) to send the output of ps aux directly into grep as input.
+Package Management:
+- Debian/Ubuntu (APT): Run "sudo apt update" to refresh package indexes, and "sudo apt install package_name" to install software.
+- Fedora/RHEL (DNF): Run "sudo dnf check-update" and "sudo dnf install package_name" to install software.
